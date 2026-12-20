@@ -3,7 +3,7 @@ public: true
 slug: 2026-manga
 layout: ../../layouts/BlogPost.astro
 title: オタク！漫画読んでるか？俺は…(2026/12/21時点)
-createdAt: 1797778336582
+createdAt: 1797778919971
 tags: []
 ---
 
