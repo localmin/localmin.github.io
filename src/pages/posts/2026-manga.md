@@ -3,7 +3,7 @@ public: true
 slug: 2026-manga
 layout: ../../layouts/BlogPost.astro
 title: オタク！漫画読んでるか？俺は…(2026/12/21時点)
-createdAt: 1797778919971
+createdAt: 1797779007828
 tags: []
 ---
 
@@ -23,7 +23,7 @@ tags: []
 ## はじめに
 これは[mstdn.maud.io Advent Calendar 2026 - Adventar](https://adventar.org/calendars/12809), 21日目の記事です。前日はkarin722さんの[チンパンジーが選ぶ！今年刺さった曲 2026 - ゴミ溜め場](https://blog.ivtune.net/2026/12/19/adv2026/)でした。
 
-今年も[昨年の記事](https:/<concealed by 1Password>.github.io/posts/2025-manga/)に引き続き漫画関連の記事を。
+今年も[昨年の記事](https://localmin.github.io/posts/2025-manga/)に引き続き漫画関連の記事を。
 ただし全部書いていくと数が膨大になるので今年は昨年記事からの差分のみ紹介します。具体的には
 - 今年から読み始めた漫画
 - 今年完結した漫画(で、私が読み終わったもの)
