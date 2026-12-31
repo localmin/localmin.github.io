@@ -79,3 +79,19 @@ pre.astro-code {
   aspect-ratio: 16 / 9;
   margin: 1em auto;
 }
+
+/* The Bluesky and X widgets replace the pasted blockquote with a div of the
+   same class, capped at about 600px and aligned left by default. */
+.markdown-content .bluesky-embed,
+.markdown-content .twitter-tweet {
+  margin-inline: auto;
+}
+
+/* Each list level indents its content by 40px on the left only. Shift embeds
+   back by half of that so they line up with the ones outside lists. */
+.markdown-content li :is(iframe[src*="youtube.com/embed/"], .bluesky-embed, .twitter-tweet) {
+  translate: -20px 0;
+}
+.markdown-content li li :is(iframe[src*="youtube.com/embed/"], .bluesky-embed, .twitter-tweet) {
+  translate: -40px 0;
+}
