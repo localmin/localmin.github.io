@@ -17,7 +17,7 @@ slug: example
 * 学歴
   * 2017/3 学士(工学)
   * 2019/3 修士(情報科学)
-      * 亜種の[Nonnegative Matrix Factorization(NMF)](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization)のアルゴリズムを研究をしていました
+      * 亜種の[Nonnegative Matrix Factorization(NMF)](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization)のアルゴリズムの研究をしていました
 * Anime Otaku(Moe-pig)
     * [はいふり](https://www.hai-furi.com/)
     * [アサルトリリィ](https://assaultlily-pj.com/)
@@ -25,9 +25,7 @@ slug: example
     * [ぼっち・ざ・ろっく](https://bocchi.rocks/) 
     * [色づく世界の明日から](https://infinitedayo.jp/archive/iroduku/)
 
-とかがかなりが好き。見た/見てる/見たいアニメは[Annict](https://annict.com/@localmin)に記録しています
-
-* [読んでる漫画一覧](https://gist.github.com/localmin/e53657ccc6d682660104046516132897)
+とかがかなり好き。見た/見てる/見たいアニメは[Annict](https://annict.com/@localmin)に、読んでる漫画は[こちらの一覧](https://gist.github.com/localmin/e53657ccc6d682660104046516132897)に記録しています
 
 ### Blog
 * [/home/localmin/tmp](https://localmin.hateblo.jp/): このサイトに書けなかったものを置いているはてなブログ
