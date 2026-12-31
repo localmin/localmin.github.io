@@ -69,3 +69,13 @@ pre.astro-code {
 .markdown-content li > p {
   margin-bottom: 0 !important;
 }
+
+/* The width attribute stays the preferred size; narrow screens shrink the
+   player below it without losing 16:9. */
+.markdown-content iframe[src*="youtube.com/embed/"] {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 1em auto;
+}
